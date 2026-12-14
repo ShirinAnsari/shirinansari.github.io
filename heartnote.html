@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeartNote - Diary with Lock</title>
+<meta name="description" content="HeartNote is a private diary app for Android that keeps your entries on your phone, with optional backup to your own Google Drive.">
+<style>
+:root { color-scheme: light; --bg:#f3f6fb; --ink:#1d2a4d; --rule:#cfd9ec; --accent:#b02a5b; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg:#121829; --ink:#e4e9f7; --rule:#2c3656; --accent:#ff8fb6; }
+}
+body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.7 Georgia, "Times New Roman", serif; }
+main { max-width:36rem; margin:0 auto; padding:3rem 1.5rem; border-left:2px solid var(--accent); }
+h1 { font-size:3rem; line-height:1.1; margin:0 0 .5rem; }
+h2 { font-size:1.35rem; margin:2.5rem 0 .5rem; border-bottom:1px solid var(--rule); }
+a { color:var(--accent); }
+@media (max-width:40rem) { main { margin-left:.75rem; } h1 { font-size:2.4rem; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>HeartNote</h1>
+  <p>HeartNote is a private diary app for Android. Its purpose is to help you write down your days and keep those memories to yourself.</p>
+
+  <h2>What you can do with HeartNote</h2>
+  <ul>
+    <li>Write diary entries and add photos.</li>
+    <li>Find past entries with search, calendar and favorites.</li>
+    <li>Lock your diary with a PIN or biometrics.</li>
+    <li>Set a daily reminder to write.</li>
+    <li>Export your diary as a ZIP file.</li>
+  </ul>
+  <p>Premium adds automatic daily backup, more photos per entry and extra color themes.</p>
+
+  <h2>Why HeartNote asks for Google Drive access</h2>
+  <p>Drive backup is optional. If you turn it on, HeartNote saves your entries and photos in a hidden app data folder in your own Google Drive, so you can restore them later.</p>
+  <p>HeartNote uses this access only to create, read, update and delete its own backup files. It cannot see your other Drive files. You can delete the backup from within the app.</p>
+
+  <h2>Privacy</h2>
+  <p>Your diary is stored on your phone. Read the <a href="https://shirinansari.github.io/HeartNote-Privacy-Policy/">HeartNote Privacy Policy</a>.</p>
+</main>
+</body>
+</html>
